@@ -1,5 +1,5 @@
 # trentino-trasporti-backend
-
+Fun fact: la estensione mjs serve perchè supporta nativamente il sistema di pacchetti
 url base: ```https://trentinotrasportibackend.netlify.app/.netlify/functions/server```
 
 
